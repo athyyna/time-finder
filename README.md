@@ -29,3 +29,22 @@ No sign-in, no server, no data leaves your browser.
 
 UK (GMT ↔ BST) and San Francisco (PST ↔ PDT) daylight saving are handled by the
 browser's built-in timezone data — there is no hard-coded offset table.
+
+## Install it as an app
+
+The repo now ships a web app manifest (`manifest.webmanifest`), app icons
+and a small service worker (`sw.js`), so Time Finder can be installed on
+your phone's home screen and opened like an app — no address bar, blue
+theme colour, and it works offline after the first visit.
+
+- **Android (Chrome):** open the Pages link, tap ⋮ → **Install app** (or
+  **Add to Home Screen**).
+- **iPhone (Safari):** open the Pages link, tap Share → **Add to Home
+  Screen**.
+- **Desktop (Chrome):** open the Pages link, click the install icon in
+  the address bar.
+
+Install only works over https, so this needs GitHub Pages enabled first
+(see above). The manifest and icons are also in this repo; if the PNG
+icons were uploaded separately, check `icon-192.png` / `icon-512.png`
+are present at the repo root.

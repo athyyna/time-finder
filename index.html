@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2563eb">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Time Finder">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Time Finder</title>
 <style>
 body{width:380px;margin:0;padding:14px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#222;background:linear-gradient(180deg,#dbeafe 0%,#eff6ff 40%,#f7f5f0 100%);background-attachment:fixed;font-size:14px}
@@ -225,6 +232,13 @@ $('time').addEventListener('input', renderAll);
   setInterval(renderNowClock, 1000);
 })();
 
+</script>
+<script>
+// Register the service worker only when served over http(s) — i.e. from
+// GitHub Pages. It does nothing for the local file or the Chrome extension.
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
 </script>
 </body>
 </html>
