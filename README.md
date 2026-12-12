@@ -45,6 +45,7 @@ theme colour, and it works offline after the first visit.
   the address bar.
 
 Install only works over https, so this needs GitHub Pages enabled first
-(see above). The manifest and icons are also in this repo; if the PNG
-icons were uploaded separately, check `icon-192.png` / `icon-512.png`
-are present at the repo root.
+(see above). The icon is a single SVG (`icon.svg`, blue clock) because
+GitHub's file-push route rejects binary PNGs; the PNG versions
+(`icon-192.png` / `icon-512.png`) exist locally if you ever want them
+uploaded as well.

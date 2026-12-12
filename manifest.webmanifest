@@ -1,1 +1,25 @@
-{"background_color":"#1e3a8a","description":"Convert a meeting time across Singapore, Jakarta, India, UK and San Francisco — live clocks, best times, copyable message.","display":"standalone","icons":[{"purpose":"any","sizes":"192x192","src":"icon-192.png","type":"image/png"},{"purpose":"any","sizes":"512x512","src":"icon-512.png","type":"image/png"},{"purpose":"maskable","sizes":"512x512","src":"icon-512-maskable.png","type":"image/png"},{"purpose":"any","sizes":"180x180","src":"apple-touch-icon.png","type":"image/png"}],"id":"./","name":"Time Finder","orientation":"portrait","scope":"./","short_name":"Time Finder","start_url":"./","theme_color":"#2563eb"}
+{
+  "background_color": "#1e3a8a",
+  "description": "Convert a meeting time across Singapore, Jakarta, India, UK and San Francisco \u2014 live clocks, best times, copyable message.",
+  "display": "standalone",
+  "icons": [
+    {
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "id": "./",
+  "name": "Time Finder",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Time Finder",
+  "start_url": "./",
+  "theme_color": "#2563eb"
+}
